@@ -24,8 +24,7 @@
 
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 
-* 演習環境への移動: [[演習フォルダ"gitc"への移動|]]
-
+* [[演習環境への移動(Move to an exercise environment)|]]
 * 0. [[Introduction|]]
 * 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|]]
 * 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|]]
