@@ -7,7 +7,7 @@
     * https://zoom.us/
     * 講義はZoomで配信されます。
     * クライアント版を推奨いたします。
-    * インストール・利用方法は[こちら]()
+    * インストール・利用方法は[こちら](https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/documents/Zoom_setup.pdf)
     * **可能な限りアップデートを行っていただき、バージョン5.14以上での利用をお願いします。**
 
 ## 講義内で使用する解析用ソフトウェア
