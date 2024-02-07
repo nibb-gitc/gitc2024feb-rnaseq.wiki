@@ -54,8 +54,8 @@ man
 * [問題資料]()
 
 * 参考資料
-    + [NGS基本データフォーマット（2022 冬 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/4_format.pdf)
-    + [クオリティコントロールとNGS基本ツール（2022 冬 NGS解析入門コーステキスト）](https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/5_ngs.pdf)
+    + [NGS基本データフォーマット（コーステキスト）](https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/4_format.pdf)
+    + [クオリティコントロールとNGS基本ツール（コーステキスト）](https://github.com/nibb-unix/gitc202402-unix/blob/main/textbook/5_ngs.pdf)
 
 ## IGV に関する宿題
 
