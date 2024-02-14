@@ -37,7 +37,7 @@ brew install wget
 ```
 
 brewでhisat2をインストールしても正常に動作しな場合は、下記のFAQのページを参考に対応ください。 <br>
-FAQ: https://github.com/nibb-gitc/gitc2023mar-rnaseq/wiki/FAQ
+FAQ: https://github.com/nibb-gitc/gitc2024feb-rnaseq/wiki/FAQ
 
 5. [stringtie](https://github.com/gpertea/stringtie) のページに行き、 ```prepDE.py``` をクリック、「Raw」ボタンを押してからブラウザの「ページを別名で保存」してダウンロードする。 ```prepDE.py3``` も同様にダウンロードしておく。
 または、
@@ -137,6 +137,6 @@ export EGGNOG_DATA_DIR="${HOME}/eggnog-mapper-data"
 
 #### 参考：
 * [Homebrew(パッケージ管理システム）(wikipedia)](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
-* [[Homebrewの使い方と用語集|https://github.com/nibb-gitc/gitc2023mar-rnaseq/blob/main/documents/brew.pdf]]
+* [[Homebrewの使い方と用語集|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/documents/brew.pdf]]
 * [python (wikipedia)](https://ja.wikipedia.org/wiki/Python)
 * [pip (wikipedia)](https://ja.wikipedia.org/wiki/Pip)
