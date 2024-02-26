@@ -49,3 +49,11 @@ $ salmon quant -i At.reference_transcripts.salmon.decoyidx -l A -o salmon_out_D1
 ```
 
 以降の解析もdecoy対応indexを使う以外は[[case1]]と同じ。
+
+### References
+
+decoy-aware indexing について
+
+* [Salmon official document](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)
+* [Srivastava, A. et al. Alignment and mapping methodology influence transcript abundance estimation. Genome Biol 21, 239 (2020).](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02151-8)
+  
