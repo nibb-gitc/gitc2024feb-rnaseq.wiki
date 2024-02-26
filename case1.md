@@ -370,7 +370,7 @@ plotMDS(D)
 
 ### 2024-2-26
 
-* decoy-aware indexについての記述と、その解析方法について[[case1-sup]]を追加。
+* decoy-aware indexについての記述と、その解析方法について[[case1-supp]]を追加。
 
 ### 2023-2-25
 
