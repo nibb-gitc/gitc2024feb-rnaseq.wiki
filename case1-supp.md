@@ -13,8 +13,19 @@ decoyを使う準備をする。まずgenome.faを使いやすいようにシン
 $ ln -s ~/data/KY/genome_base/genome.fa
 ```
 
-decoy配列のIDリストを作成する。これをsalmon indexに渡す必要があるので。
+decoy配列のIDリストを作成する。これをsalmon indexに渡す必要があるので。以下のようにgrep, cut, sed を駆使して、IDを抽出し、decoys.txt ファイルに保存する。
 
 ```
 $ grep "^>" genome.fa |cut -d " " -f 1 |sed 's/>//g' > decoys.txt
+
+$ cat decoy.txt     #<- ファイル内容の確認
+1
+2
+3
+4
+5
+Mt
+Pt
 ```
+
+
