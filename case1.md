@@ -1,6 +1,6 @@
 # Case study 1: Transcript-based RNA-seq pipeline
 
-updated: Aug 28, 2022
+last updated: Feb 26, 2024
 
 Copyright: Shuji Shigenobu <shige@nibb.ac.jp> (NIBB)
 
@@ -116,6 +116,8 @@ Salmon を使って、リードのマッピングとカウントを同時に行�
 ```
 $ salmon index -t Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa -i At.reference_transcripts.salmon.idx -k 31
 ```
+
+(発展)　通常は上記の通り、transcriptのインデクシングのみで十分だが、より正確性を高めるためには、decoy-aware なindexingが推奨されている。具体的な方法は、こちら => [[case1-supp]]
 
 
 ### Mapping and quantification
