@@ -10,15 +10,19 @@ decoyは日本語で「囮（おとり）」。ここではdecoyとしてwhole g
 
 この練習問題ではシロイヌナズナの全ゲノム配列をdecoyとして使う。シロイヌナズナのゲノム配列は、data/KY/genome_base/genome.fa にあるのでこれを使う。
 
-
-
 decoyを使う準備をする。まずgenome.faを使いやすいようにシンボリックリンクをはる。
 
 ```
 $ ln -s ~/data/KY/genome_base/genome.fa
 ```
 
-decoy配列のIDリストを作成する。これをsalmon indexに渡す必要があるので。以下のようにgrep, cut, sed を駆使して、IDを抽出し、decoys.txt ファイルに保存する。
+transcriptome配列とdecoy配列（ここでは全ゲノム）を結合する。その際、decoy配列はtranscriptome reference 配列の「後」に位置しなければならない（開発者ドキュメントより）。
+
+```
+$ cat Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa genome.fa > Athaliana_transcriptome_plus_genome.fasta
+```
+
+decoy配列のIDリストを作成する。以下のようにgrep, cut, sed を駆使して、IDを抽出し、decoys.txt ファイルに保存する。
 
 ```
 $ grep "^>" genome.fa |cut -d " " -f 1 |sed 's/>//g' > decoys.txt
@@ -36,7 +40,7 @@ Pt
 これらのファイルを使って、decoy-awareなindexingを行う。
 
 ```
-$ salmon index -t Athaliana_167_TAIR10.transcript_primaryTranscriptOnly_plus_genome.fa -d decoys.txt -p 4 -i At.reference_transcripts.salmon.decoyidx
+$ salmon index -t Athaliana_transcriptome_plus_genome.fasta -d decoys.txt -p 4 -i At.reference_transcripts.salmon.decoyidx
 ```
 
 => decoy-aware index: At.reference_transcripts.salmon.decoyidx が完成
@@ -59,4 +63,7 @@ decoy-aware indexing について
 
 * [Salmon official document](https://salmon.readthedocs.io/en/latest/salmon.html#preparing-transcriptome-indices-mapping-based-mode)
 * [Srivastava, A. et al. Alignment and mapping methodology influence transcript abundance estimation. Genome Biol 21, 239 (2020).](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02151-8)
-  
+
+decoy indexの作成法
+
+* https://combine-lab.github.io/alevin-tutorial/2019/selective-alignment/
