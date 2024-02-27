@@ -6,7 +6,10 @@
 
 通常は[[case1]]の通り、transcriptのインデクシングのみで十分だが、より正確性を高めるためには、decoy-aware なindexingが推奨されている。
 
-decoyは日本語で「囮（おとり）」。ここではdecoyとしてwhole genomeを使う。genomeを「おとり」にすることによって、non-transcriptomicな（しかしゲノムの他の部分由来である）リードを誤ってtranscriptと認識してカウントしてしまうことを避けることができる。この練習問題ではシロイヌナズナの全ゲノム配列をdecoyとして使う。シロイヌナズナのゲノム配列は、data/KY/genome_base/genome.fa にあるのでこれを使う。
+decoyは日本語で「囮（おとり）」。ここではdecoyとしてwhole genomeを使う。genomeを「おとり」にすることによって、non-transcriptomicな（しかしゲノムの他の部分由来である）リードを誤ってtranscriptと認識してカウントしてしまうことを避けることができる。そのアルゴリズムと効果については以下の論文に詳述されている[ (Srivastava et al. 2020) ](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-020-02151-8)。
+
+この練習問題ではシロイヌナズナの全ゲノム配列をdecoyとして使う。シロイヌナズナのゲノム配列は、data/KY/genome_base/genome.fa にあるのでこれを使う。
+
 
 
 decoyを使う準備をする。まずgenome.faを使いやすいようにシンボリックリンクをはる。
