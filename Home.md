@@ -25,7 +25,7 @@
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 
 * [[演習環境への移動(Move to an exercise environment)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/%E6%BC%94%E7%BF%92%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%A7%BB%E5%8B%95.pdf]]
-* 0. [[Introduction|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/0_GITC2301-overview.pdf]]
+* 0. [[Introduction|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/0_GITC2402-overview_HO.pdf]]
 * 1. [[NGS 基本フォーマットとツール (NGS Basic Formats and Tools, reviewing the last lecture + supplement)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/1_NGS_advanced_202402.pdf]]
 * 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/2_NGS%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf]]
 * 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/3_GITC2024Feb-RNAseqPLbasic_SS_24223a.pdf]]
