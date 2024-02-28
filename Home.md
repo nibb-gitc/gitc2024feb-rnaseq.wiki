@@ -30,6 +30,7 @@
 * 2. [[NGS 基本ツール：IGV (NGS basic tools: IGV)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/2_NGS%E5%8F%AF%E8%A6%96%E5%8C%96%E3%83%84%E3%83%BC%E3%83%ABIGV.pdf]]
 * 3. [[RNA-seq の解析パイプライン：基礎 (RNA-seq analysis pipeline: Basics)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/3_GITC2024Feb-RNAseqPLbasic_SS_24223a.pdf]]
 * 4. [[RNA-seq：トランスクリプトベース (RNA-seq analysis pipeline: Transcript-based)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/4_GITC2024Feb-RNAseqTranscriptBased_SS_240223a.pdf]]
+    * 一部修正しました(2/28 16:15) [[RNA-seq：トランスクリプトベース|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/4.1_GITC2024Feb-RNAseqTranscriptBased_SS_240223a.pdf]]
 * 5. [[RNA-seq：ゲノムベース (RNA-seq analysis pipeline: Genome-based)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/5_RNA-Seq%20genome%20base.pdf]]
 * 6. [RNA-seq：_de novo_ & single cell (RNA-seq analysis pipeline: _de novo_)](https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/6_GITC2024Feb-RNAseqDeNovo_SS_240223a.pdf)
 * 7. [[多変量解析 (Multivariate analysis)|https://github.com/nibb-gitc/gitc2024feb-rnaseq/blob/main/textbook/7_Multivariate_analysis.pdf]]
