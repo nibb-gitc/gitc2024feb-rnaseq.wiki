@@ -11,7 +11,7 @@
 * [[正誤表|Errata]]
 * 受講後アンケート
   * [[受講生の方|https://forms.gle/ndJJwZ1MdXtrcNnr7]]
-  * [[聴講生の方|]]
+  * [[聴講生の方|https://forms.gle/6k4QEaSW8KWqyEr97]]
 
 ## 参考
 * [[GITC NGS解析入門 Wiki|https://github.com/nibb-unix/gitc202402-unix/wiki]]
