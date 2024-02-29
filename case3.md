@@ -159,7 +159,7 @@ gunzip Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.gz
 ```
 salmon index -t Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa -i Athaliana_167_TAIR10.transcript_primaryTranscriptOnly.fa.salmon.idx -k 31
 ```
-この作業は一度やればよい。case1でも同じリファレンスを使ったので、コピーしても良い。
+この作業は一度やればよい。case1でも同じリファレンスを使ったので、コピーしても良い。[[case1-supp]]で示したようにdecoy-awareなindexを使っても良い。
 
 ### Mapping and quantification
 
