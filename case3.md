@@ -81,6 +81,9 @@ DRR168794	2D2L_rep3     2D2L
 ```sh
 prefetch DRR168786
 ```
+
+(注：基生研のbias5環境をお使いの方へ＞sratoolkit ver3.0以降でないとエラーが出るので、 module load sratoolkit/3.0.0 などとして、ver3.0以降のバージョンを読み込んでください。)
+
 一括ダウンロードも可能
 ```
 prefetch DRR168787 DRR168788 DRR168789 DRR168790
